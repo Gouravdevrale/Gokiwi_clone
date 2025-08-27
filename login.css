@@ -1,0 +1,176 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+}
+video{
+    height:100%;
+    width:100%;
+    object-fit: cover;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+
+    .left-section{
+        height:100%;
+        width: 50%;
+        background-color: transparent;
+    }
+
+    .right-section{
+        height:100%;
+        width: 50%;
+        background-color: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        .form{
+            height: 90%;
+            width: 65%;
+            /* border-radius: 30px; */
+
+            .top-section{
+                border: 1px solid #000;
+                height: 37%;
+                width: 100%;
+                border-radius: 30px 30px 0px 0px;
+               backdrop-filter: blur(16px) saturate(180%);
+              -webkit-backdrop-filter: blur(16px) saturate(180%);
+              background-color: rgba(255, 255, 255, 0.75);
+             /* border-radius: 12px; */
+             border: 1px solid rgba(209, 213, 219, 0.3);
+            padding-top: 24px;
+             display: flex;
+             align-items: center;
+             justify-content: space-evenly;
+             flex-direction: column;
+
+             img{
+                height: 35px;
+             }
+
+             p{
+                font-size: 21px;
+                font-weight: 600;
+                line-height: 50px;
+             }
+
+             .image-section{
+                height: 25%;
+                width: 80%;
+                display: flex;
+                align-items: center;
+                justify-content: space-evenly;
+                gap: 10px;
+                img{
+                    height: 35%;
+                }
+             }
+            }
+
+            .bottom-section{
+                height: 63%;
+                width: 100%;
+                border-radius: 0px 0px 30px 30px;
+                 backdrop-filter: blur(16px) saturate(180%);
+                -webkit-backdrop-filter: blur(16px) saturate(180%);
+                  background-color: rgba(255, 255, 255, 0.86);
+                /* border-radius: 12px; */
+                  border: 1px solid rgba(209, 213, 219, 0.3);
+
+                  .input-section{
+                    /* border: 1px solid rgba(30,25,25); */
+                    height: 50%;
+                    width: 100%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    flex-direction: column;
+                    gap: 20px;
+
+                    p{
+                        font-size: 1.1rem;
+                        letter-spacing: 1px;
+                    }
+                    input{
+                        border: 1.4px solid #84c707;
+                        height: 40px;
+                        width: 80%;
+                        border-radius: 30px;
+                        padding-left: 23px;
+                        outline: none;
+                    }
+                  }
+
+                  .submit-section{
+                    height: 50%;
+                    width: 100%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    flex-direction: column;
+                    gap: 20px;
+
+                  button{
+                    width: 80%;
+                    height: 60px;
+                    font-weight: 500;
+                    border-radius: 40px;
+                    font-size: 20px;
+                    border: none;
+                    background-color: #b9bbb7;
+
+                  }
+                  }
+            }
+        }
+    }
+}
+::placeholder{
+    color: rgba(128, 128, 128, 0.505);
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+
+span a {
+    color: #5d91d6;
+}
+
+.mic-system{
+    height: 45px;
+    width: 65px;
+    border-radius: 30px;
+    background-color: #81d829;
+    position: fixed;
+    right: 20px;
+    z-index: 30;
+    bottom: 20px;
+
+    transition: all 0.3s ease-in-out;
+    font-size: 25px;
+    color: white;
+    padding-top: 10px;
+    text-align: center;
+}
+
+.mic-system:hover{
+    background-color: white;
+    color: #81d829;
+    cursor: pointer;
+}
+
+button:hover{
+    cursor: pointer;
+}
